@@ -1,0 +1,80 @@
+/* Estilos de apoyo a las animaciones de la landing. Las animaciones viven en
+   GSAP (IntroPortal y RevelarAlScroll); aquí solo quedan los estados de
+   partida y los respaldos para cuando no hay JavaScript. */
+
+/* ── Entrada: portal al universo de Bello ── */
+.intro-portal {
+  --hueco: 0vmax;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  background: var(--blanco);
+  /* El iris: un agujero circular que crece desde el centro. */
+  -webkit-mask-image: radial-gradient(
+    circle at 50% 50%,
+    transparent var(--hueco),
+    #000 calc(var(--hueco) + 2px)
+  );
+  mask-image: radial-gradient(
+    circle at 50% 50%,
+    transparent var(--hueco),
+    #000 calc(var(--hueco) + 2px)
+  );
+  /* Respaldo sin JavaScript: la capa se retira sola. GSAP lo anula. */
+  animation: intro-respaldo 0s 2.5s forwards;
+}
+@keyframes intro-respaldo {
+  to {
+    visibility: hidden;
+  }
+}
+[data-cinta-portal] {
+  opacity: 0;
+}
+
+/* ── Universo: estampillas de Bello alrededor del logo ── */
+.sticker {
+  display: block;
+  filter: drop-shadow(0 10px 14px rgb(19 40 90 / 0.2));
+  will-change: transform;
+}
+@media (hover: hover) and (pointer: fine) {
+  .sticker {
+    pointer-events: auto;
+  }
+}
+
+/* ── Colección: columnas alternas desfasadas, como en un álbum ── */
+.coleccion-item:nth-child(even) {
+  position: relative;
+  top: 3.5rem;
+}
+
+.estampilla-album {
+  rotate: var(--giro, 0deg);
+  transition:
+    rotate 0.35s var(--ease-vagon),
+    transform 0.35s var(--ease-vagon);
+}
+
+/* Al pasar el mouse: se endereza, sube y crece un poco. */
+@media (hover: hover) and (pointer: fine) {
+  .estampilla-album:hover {
+    rotate: 0deg;
+    transform: translateY(-10px) scale(1.045);
+  }
+  .estampilla-album:hover .estampilla {
+    filter: drop-shadow(0 2px 2px rgb(19 40 90 / 0.14))
+      drop-shadow(0 18px 26px rgb(19 40 90 / 0.22));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-portal {
+    display: none;
+  }
+  .estampilla-album {
+    transition: none;
+  }
+}

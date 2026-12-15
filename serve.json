@@ -1,0 +1,13 @@
+{
+  "headers": [
+    {
+      "source": "/assets/mapa-turistico-bello.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Mapa turistico de Bello.pdf\""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,859 @@
+{
+  "titulo": "El Ferrocarril Bellanita",
+  "entrada": "¡Pasajeros al tren! Sube al Ferrocarril Bellanita y viaja por cuatro estaciones. En cada parada encontrarás lugares, historias y retos. Completa tu boleto y descubre qué clase de viajero eres.",
+  "boton_entrada": "Subir al tren",
+  "estaciones": [
+    {
+      "id": 1,
+      "nombre": "Rieles de Hatoviejo",
+      "etapa": "Bello del pasado",
+      "coleccion": "chozas",
+      "pieza": "choza",
+      "intro": "Ajusta tu boleto. La primera parada te lleva a las casas, los caminos y las plazas donde empezó a construirse la memoria de Bello."
+    },
+    {
+      "id": 2,
+      "nombre": "El Silbato de los Talleres",
+      "etapa": "Bello ferroviaria",
+      "coleccion": "vagones",
+      "pieza": "vagon",
+      "intro": "Suena el silbato. Mira por la ventana: llegamos a los talleres que conectaron el trabajo de Bello con el Ferrocarril de Antioquia."
+    },
+    {
+      "id": 3,
+      "nombre": "Entre Hilos y Telares",
+      "etapa": "Bello textil",
+      "coleccion": "hilos",
+      "pieza": "hilo",
+      "intro": "El tren se detiene junto a la fábrica. Sigue las huellas de los telares, los vagones y las personas que hicieron de Bello una ciudad obrera."
+    },
+    {
+      "id": 4,
+      "nombre": "Bello en Movimiento",
+      "etapa": "Bello moderna",
+      "coleccion": "aves",
+      "pieza": "ave",
+      "intro": "La última estación abre la ventana al Bello de hoy. Sigue el hilo entre la ciudad, sus celebraciones y los paisajes que la rodean."
+    }
+  ],
+  "retos": [
+    {
+      "id": 1,
+      "estacion": 1,
+      "atractivo": "Museo Choza Marco Fidel Suárez",
+      "ilustracion": "/assets/ilustraciones/09-museo-choza-marco-fidel-suarez.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué técnica tradicional se usó para construir los muros de la vivienda natal de Marco Fidel Suárez?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Tapia pisada"
+        },
+        {
+          "id": "B",
+          "texto": "Bahareque"
+        },
+        {
+          "id": "C",
+          "texto": "Mampostería de ladrillo"
+        }
+      ],
+      "clave": "B",
+      "explicacion": "La choza también conserva rasgos de la vivienda tradicional, como la cubierta de paja y el piso en tierra."
+    },
+    {
+      "id": 2,
+      "estacion": 1,
+      "atractivo": "Capilla Nuestra Señora del Rosario de Hato Viejo",
+      "ilustracion": "/assets/ilustraciones/11-capilla-de-hato-viejo.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué detalle permite reconocer el entorno de esta capilla histórica?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "La Ronda, un espacio de circulación alrededor del templo"
+        },
+        {
+          "id": "B",
+          "texto": "Una plataforma para vagones"
+        },
+        {
+          "id": "C",
+          "texto": "Una galería de comercios bajo techo"
+        }
+      ],
+      "clave": "A",
+      "explicacion": "Ese espacio separa la capilla de los edificios vecinos y permite circular alrededor de ella."
+    },
+    {
+      "id": 3,
+      "estacion": 1,
+      "atractivo": "Parque Santander",
+      "ilustracion": "/assets/ilustraciones/12-parque-santander.webp",
+      "tipo": "seleccion",
+      "pregunta": "Antes de convertirse en el parque principal, ¿qué función tenía este espacio en Hatoviejo?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Patio de una fábrica"
+        },
+        {
+          "id": "B",
+          "texto": "Estación de carga"
+        },
+        {
+          "id": "C",
+          "texto": "Plaza de encuentro y comercio"
+        }
+      ],
+      "clave": "C",
+      "explicacion": "La plaza se demarcó en 1796 y fue un punto central de la vida religiosa, comercial y social."
+    },
+    {
+      "id": 4,
+      "estacion": 1,
+      "atractivo": "Camino de Corrales",
+      "ilustracion": "/assets/ilustraciones/21-camino-de-corrales.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Entre qué lugares se extendía el trazado histórico asociado a este camino empedrado?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Niquía y San Pedro de los Milagros"
+        },
+        {
+          "id": "B",
+          "texto": "San Félix y San Jerónimo"
+        },
+        {
+          "id": "C",
+          "texto": "Bello y Envigado"
+        }
+      ],
+      "clave": "A",
+      "explicacion": "En el Cerro Quitasol quedan tramos empedrados y estructuras de piedra vinculados a ese antiguo recorrido."
+    },
+    {
+      "id": 5,
+      "estacion": 1,
+      "atractivo": "Ermita Nuestra Señora de Fátima (El Templete)",
+      "ilustracion": "/assets/ilustraciones/01-el-templete-de-fatima.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Cuál era el papel de El Templete antes de que San Félix contara con su iglesia principal?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Servía como aula de música"
+        },
+        {
+          "id": "B",
+          "texto": "Era un lugar de reunión para las celebraciones religiosas"
+        },
+        {
+          "id": "C",
+          "texto": "Guardaba herramientas del ferrocarril"
+        }
+      ],
+      "clave": "B",
+      "explicacion": "La ermita de Sabanalarga conserva la memoria de esas primeras reuniones de la comunidad."
+    },
+    {
+      "id": 6,
+      "estacion": 1,
+      "atractivo": "Iglesia de San Félix",
+      "ilustracion": "/assets/ilustraciones/05-iglesia-de-san-felix.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué hizo posible la construcción de la iglesia, iniciada en 1956?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Una obra para ampliar los talleres ferroviarios"
+        },
+        {
+          "id": "B",
+          "texto": "El traslado de una capilla desde el centro de Bello"
+        },
+        {
+          "id": "C",
+          "texto": "El trabajo vecinal, los aportes comunitarios y la donación del terreno"
+        }
+      ],
+      "clave": "C",
+      "explicacion": "Los habitantes participaron con donaciones y actividades colectivas para levantar el templo."
+    },
+    {
+      "id": 7,
+      "estacion": 1,
+      "atractivo": "Iglesia Nuestra Señora del Rosario – Casa Cural – Cripta",
+      "ilustracion": "/assets/ilustraciones/07-iglesia-del-rosario.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué otros espacios forman parte del conjunto de la iglesia frente al parque Santander?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Una biblioteca y un museo"
+        },
+        {
+          "id": "B",
+          "texto": "La Casa Cural y la cripta"
+        },
+        {
+          "id": "C",
+          "texto": "Un mercado y una plazoleta de carga"
+        }
+      ],
+      "clave": "B",
+      "explicacion": "La Casa Cural está adosada al templo y se comunica con él desde el interior."
+    },
+    {
+      "id": 8,
+      "estacion": 1,
+      "atractivo": "Queso campesino de hoja",
+      "ilustracion": "/assets/ilustraciones/13-queso-campesino-de-hoja.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué hoja se usa tradicionalmente para envolver este quesito?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Achira"
+        },
+        {
+          "id": "B",
+          "texto": "Café"
+        },
+        {
+          "id": "C",
+          "texto": "Guayabo"
+        }
+      ],
+      "clave": "A",
+      "explicacion": "La técnica de transformar la cuajada y envolver el quesito forma parte de los saberes lecheros de San Félix."
+    },
+    {
+      "id": 9,
+      "estacion": 2,
+      "atractivo": "Parque de Artes y Oficios (PAO) – Talleres del Ferrocarril",
+      "ilustracion": "/assets/ilustraciones/04-parque-de-artes-y-oficios.webp",
+      "tipo": "verdadero_falso",
+      "pregunta": "En los antiguos talleres se mantenían y reparaban equipos ferroviarios.",
+      "opciones": [
+        {
+          "id": "V",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "F",
+          "texto": "Falso"
+        }
+      ],
+      "clave": "V",
+      "explicacion": "Los talleres también fabricaban componentes para el ferrocarril. Fueron un centro de trabajo industrial."
+    },
+    {
+      "id": 10,
+      "estacion": 2,
+      "atractivo": "Antiguos Talleres del Ferrocarril – PAO",
+      "ilustracion": "/assets/ilustraciones/04-parque-de-artes-y-oficios.webp",
+      "tipo": "verdadero_falso",
+      "pregunta": "Los antiguos talleres se consolidaron como complejo ferroviario en la década de 1970.",
+      "opciones": [
+        {
+          "id": "V",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "F",
+          "texto": "Falso"
+        }
+      ],
+      "clave": "F",
+      "explicacion": "La ficha del PAO ubica la consolidación del complejo en la década de 1920."
+    },
+    {
+      "id": 11,
+      "estacion": 2,
+      "atractivo": "Antiguos Talleres del Ferrocarril – PAO",
+      "ilustracion": "/assets/ilustraciones/04-parque-de-artes-y-oficios.webp",
+      "tipo": "verdadero_falso",
+      "pregunta": "Las naves de ladrillo, concreto y metal ayudan a reconocer el pasado industrial del lugar.",
+      "opciones": [
+        {
+          "id": "V",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "F",
+          "texto": "Falso"
+        }
+      ],
+      "clave": "V",
+      "explicacion": "Los materiales y las naves conservan huellas de las técnicas constructivas y de los antiguos espacios de trabajo."
+    },
+    {
+      "id": 12,
+      "estacion": 2,
+      "atractivo": "Parque de Artes y Oficios (PAO)",
+      "ilustracion": "/assets/ilustraciones/04-parque-de-artes-y-oficios.webp",
+      "tipo": "verdadero_falso",
+      "pregunta": "El proyecto del PAO se concibió para usar las naves únicamente como depósito de trenes.",
+      "opciones": [
+        {
+          "id": "V",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "F",
+          "texto": "Falso"
+        }
+      ],
+      "clave": "F",
+      "explicacion": "El PAO integra usos culturales y educativos, con espacios para formación artística y actividades ciudadanas."
+    },
+    {
+      "id": 13,
+      "estacion": 2,
+      "atractivo": "Antigua estación y talleres del Ferrocarril de Antioquia",
+      "ilustracion": "/assets/ilustraciones/04-parque-de-artes-y-oficios.webp",
+      "tipo": "ordenar",
+      "pregunta": "Pon estos hitos ferroviarios de Bello del más antiguo al más reciente.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Se consolidan los talleres ferroviarios"
+        },
+        {
+          "id": "B",
+          "texto": "El antiguo complejo se destina a usos culturales como PAO"
+        },
+        {
+          "id": "C",
+          "texto": "Se establece la estación del ferrocarril, en 1913"
+        }
+      ],
+      "clave": ["C", "A", "B"],
+      "explicacion": "La estación antecedió a los talleres de los años veinte. La reutilización cultural llegó después de la etapa industrial."
+    },
+    {
+      "id": 14,
+      "estacion": 2,
+      "atractivo": "Entorno ferroviario de Fabricato",
+      "ilustracion": "/assets/ilustraciones/29-fabricato.webp",
+      "tipo": "verdadero_falso",
+      "pregunta": "Los rieles llegaban al interior de la fábrica y facilitaban el descargue de maquinaria y carbón.",
+      "opciones": [
+        {
+          "id": "V",
+          "texto": "Verdadero"
+        },
+        {
+          "id": "F",
+          "texto": "Falso"
+        }
+      ],
+      "clave": "V",
+      "explicacion": "La conexión ferroviaria facilitaba el abastecimiento de la fábrica y el movimiento de mercancías."
+    },
+    {
+      "id": 15,
+      "estacion": 2,
+      "atractivo": "Bulevar de la Cultura – Avenida Suárez",
+      "ilustracion": "/assets/ilustraciones/03-bulevar-de-la-cultura.webp",
+      "tipo": "seleccion",
+      "pregunta": "Al continuar el recorrido hacia el centro histórico, ¿qué une el Bulevar de la Cultura?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Piamonte y Chorrolato"
+        },
+        {
+          "id": "B",
+          "texto": "San Félix y el Cerro Quitasol"
+        },
+        {
+          "id": "C",
+          "texto": "El Parque Santander con el entorno del monumento a Marco Fidel Suárez y el Parque Andrés Bello"
+        }
+      ],
+      "clave": "C",
+      "explicacion": "Este corredor peatonal del centro se incluye como enlace narrativo entre la memoria industrial y el patrimonio urbano."
+    },
+    {
+      "id": 16,
+      "estacion": 2,
+      "atractivo": "Parque Andrés Bello",
+      "ilustracion": "/assets/ilustraciones/08-parque-andres-bello.webp",
+      "tipo": "seleccion",
+      "pregunta": "En el recorrido por el centro histórico, ¿con qué conjunto se relaciona el origen de este parque?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Con el monumento a Marco Fidel Suárez"
+        },
+        {
+          "id": "B",
+          "texto": "Con la Plaza de Mercado actual"
+        },
+        {
+          "id": "C",
+          "texto": "Con el Coliseo Cubierto Tulio Ospina"
+        }
+      ],
+      "clave": "A",
+      "explicacion": "El parque nació ligado al conjunto conmemorativo. Hoy también es un lugar de encuentro y expresión artística urbana."
+    },
+    {
+      "id": 17,
+      "estacion": 3,
+      "atractivo": "Fabricato – La fábrica de hilados y tejidos",
+      "ilustracion": "/assets/ilustraciones/29-fabricato.webp",
+      "tipo": "seleccion",
+      "pregunta": "Si vieras un telar en funcionamiento, ¿qué parte del trabajo de la fábrica estarías observando?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "La transformación del hilo en tela"
+        },
+        {
+          "id": "B",
+          "texto": "El movimiento de los vagones de carga"
+        },
+        {
+          "id": "C",
+          "texto": "La distribución de los productos en el mercado"
+        }
+      ],
+      "clave": "A",
+      "explicacion": "Los husos se asocian con la producción del hilo. Los telares entrecruzan hilos para crear tejidos.",
+      "contexto": "En 1923 empezó a operar en Bello la Fábrica de Hilados y Tejidos del Hato, conocida como Fabricato. Los husos y los telares formaban parte de su maquinaria."
+    },
+    {
+      "id": 18,
+      "estacion": 3,
+      "atractivo": "Fabricato y Ferrocarril de Antioquia – Una fábrica conectada",
+      "ilustracion": "/assets/ilustraciones/29-fabricato.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué ventaja le daba a Fabricato tener los rieles tan cerca?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Construir más viviendas alrededor de la fábrica"
+        },
+        {
+          "id": "B",
+          "texto": "Recibir insumos pesados cerca de donde se usaban"
+        },
+        {
+          "id": "C",
+          "texto": "Concentrar las ventas en el parque principal"
+        }
+      ],
+      "clave": "B",
+      "explicacion": "La conexión reducía los traslados entre la estación y la fábrica. El carbón alimentaba la caldera.",
+      "contexto": "La fábrica se ubicó junto a la estación. Los rieles llegaban a sus instalaciones y por allí entraban vagones con carbón y maquinaria."
+    },
+    {
+      "id": 19,
+      "estacion": 3,
+      "atractivo": "Parque de Artes y Oficios (PAO) – Oficios del ferrocarril",
+      "ilustracion": "/assets/ilustraciones/04-parque-de-artes-y-oficios.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué oficio explica el uso original de esas naves?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Hilar y tejer fibras"
+        },
+        {
+          "id": "B",
+          "texto": "Almacenar y vender víveres"
+        },
+        {
+          "id": "C",
+          "texto": "Reparar equipos y fabricar piezas ferroviarias"
+        }
+      ],
+      "clave": "C",
+      "explicacion": "Los talleres eran espacios de trabajo técnico. Sus estructuras de ladrillo, concreto y metal permiten reconocer ese pasado.",
+      "contexto": "En el PAO se conservan antiguas naves industriales. Su tamaño permite imaginar el trabajo que exigían los equipos de gran formato."
+    },
+    {
+      "id": 20,
+      "estacion": 3,
+      "atractivo": "Parque de Artes y Oficios (PAO) – De talleres a espacio cultural",
+      "ilustracion": "/assets/ilustraciones/04-parque-de-artes-y-oficios.webp",
+      "tipo": "seleccion",
+      "pregunta": "Al recorrer el PAO, ¿qué dos historias podrías reconocer en un mismo lugar?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "La de los oficios ferroviarios y la de la formación artística"
+        },
+        {
+          "id": "B",
+          "texto": "La de la producción textil y la del abastecimiento de la plaza"
+        },
+        {
+          "id": "C",
+          "texto": "La de los cultivos rurales y la del transporte de leche"
+        }
+      ],
+      "clave": "A",
+      "explicacion": "Las naves guardan la memoria del trabajo industrial y los usos culturales le dan al conjunto una función en el Bello de hoy.",
+      "contexto": "Las antiguas instalaciones ferroviarias se reaprovecharon en un proyecto con aulas y espacios para las artes."
+    },
+    {
+      "id": 21,
+      "estacion": 3,
+      "atractivo": "Compañía Antioqueña de Tejidos – Betsabé Espinal",
+      "ilustracion": "/assets/ilustraciones/29-fabricato.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué buscaban mejorar con sus reclamos?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Las rutas por las que se despachaba la tela"
+        },
+        {
+          "id": "B",
+          "texto": "Sus salarios y condiciones de trabajo"
+        },
+        {
+          "id": "C",
+          "texto": "Los diseños que la fábrica ofrecía a sus compradores"
+        }
+      ],
+      "clave": "B",
+      "explicacion": "Entre las demandas estaban el pago, el trato dentro de la fábrica y el fin de sanciones injustificadas. La huelga ocurrió en la Compañía Antioqueña de Tejidos.",
+      "contexto": "En 1920, Betsabé Espinal lideró una huelga de obreras en la Compañía Antioqueña de Tejidos, una fábrica de Bello. Las trabajadoras se organizaron para reclamar cambios."
+    },
+    {
+      "id": 22,
+      "estacion": 3,
+      "atractivo": "Fabricato – Barrio Santana",
+      "ilustracion": "/assets/ilustraciones/29-fabricato.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué ayuda a entender esa relación entre la fábrica y el barrio?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Cómo se organizaba la carga en la estación"
+        },
+        {
+          "id": "B",
+          "texto": "Cómo se comercializaban las telas en otras ciudades"
+        },
+        {
+          "id": "C",
+          "texto": "Cómo el trabajo industrial influyó en los lugares donde vivían las familias"
+        }
+      ],
+      "clave": "C",
+      "explicacion": "La memoria textil también se encuentra en los barrios, las casas y las historias de las familias obreras.",
+      "contexto": "La historia recogida por Comfama recuerda que Fabricato construyó viviendas para trabajadores en el barrio Santana."
+    },
+    {
+      "id": 23,
+      "estacion": 3,
+      "atractivo": "Biblioteca Comfama Bello – Libros junto a la fábrica",
+      "ilustracion": "/assets/ilustraciones/29-fabricato.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué práctica acercó esa colección a las familias?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Los trabajadores podían llevar libros a casa"
+        },
+        {
+          "id": "B",
+          "texto": "Los libros se usaban solo para capacitar supervisores"
+        },
+        {
+          "id": "C",
+          "texto": "La colección se consultaba únicamente en la oficina de la fábrica"
+        }
+      ],
+      "clave": "A",
+      "explicacion": "La colección creció y pasó a una casa cercana. Comfama la recuerda como antecedente de su biblioteca en Bello.",
+      "contexto": "Cerca de la salida de Fabricato se puso una pequeña colección de libros al alcance de los trabajadores."
+    },
+    {
+      "id": 24,
+      "estacion": 3,
+      "atractivo": "Museo Choza Marco Fidel Suárez – El legado de Fabricato",
+      "ilustracion": "/assets/ilustraciones/09-museo-choza-marco-fidel-suarez.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Para qué se construyó una estructura monumental junto a la choza?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Trasladar allí las aulas de la fábrica"
+        },
+        {
+          "id": "B",
+          "texto": "Resguardar la vivienda original y contar su historia"
+        },
+        {
+          "id": "C",
+          "texto": "Convertir la vivienda en oficinas de los talleres"
+        }
+      ],
+      "clave": "B",
+      "explicacion": "El conjunto te permite ver la vivienda conservada y entender cómo una empresa textil participó en la protección de la memoria de Bello.",
+      "contexto": "Fabricato apoyó un homenaje por el centenario del nacimiento de Marco Fidel Suárez. En el conjunto se conservó su casa natal de bahareque y paja."
+    },
+    {
+      "id": 25,
+      "estacion": 4,
+      "atractivo": "Biblioteca Pública Marco Fidel Suárez – Sala Arqueológica de Bello",
+      "ilustracion": "/assets/ilustraciones/02-biblioteca-marco-fidel-suarez.webp",
+      "tipo": "ordenar",
+      "pregunta": "Ordena tres hitos de la Biblioteca Pública Marco Fidel Suárez, del primero al último.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "El Banco de la República construye una sede para su funcionamiento"
+        },
+        {
+          "id": "B",
+          "texto": "Abre la biblioteca en un local cerca del parque"
+        },
+        {
+          "id": "C",
+          "texto": "Se conforma el Centro Cultural Marco Fidel Suárez"
+        }
+      ],
+      "clave": ["C", "B", "A"],
+      "explicacion": "El Centro Cultural se conformó en 1948, la biblioteca abrió en 1949 y la edificación del Banco se construyó en 1957. La Sala Centenario alberga hoy la exposición arqueológica descrita en la ficha."
+    },
+    {
+      "id": 26,
+      "estacion": 4,
+      "atractivo": "Coliseo Cubierto Tulio Ospina",
+      "ilustracion": "/assets/ilustraciones/17-unidad-deportiva-tulio-ospina.webp",
+      "tipo": "ordenar",
+      "pregunta": "Organiza estos tres momentos del coliseo del más antiguo al más reciente.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Apertura de los Juegos Escolares del Valle de Aburrá"
+        },
+        {
+          "id": "B",
+          "texto": "Entrada en funcionamiento con los Juegos Centroamericanos y del Caribe"
+        },
+        {
+          "id": "C",
+          "texto": "Remodelación para los Juegos Suramericanos"
+        }
+      ],
+      "clave": ["B", "C", "A"],
+      "explicacion": "Los tres momentos corresponden a 1978, 2010 y 2026, respectivamente."
+    },
+    {
+      "id": 27,
+      "estacion": 4,
+      "atractivo": "Plaza de Mercado de Bello y dulces típicos",
+      "ilustracion": "/assets/ilustraciones/06-plaza-de-mercado-de-bello.webp",
+      "tipo": "seleccion",
+      "pregunta": "¿Qué pareja reúne un lugar tradicional de abastecimiento de Bello y un dulce documentado en su cocina?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Parque Santander y brevas con arequipe"
+        },
+        {
+          "id": "B",
+          "texto": "Plaza de Mercado y miguelucho"
+        },
+        {
+          "id": "C",
+          "texto": "Cerro Quitasol y bocadillo veleño"
+        }
+      ],
+      "clave": "B",
+      "explicacion": "La plaza ha sido un lugar de abasto e intercambio. El miguelucho aparece en la ficha de dulces típicos, junto con las panelitas y la leche asada."
+    },
+    {
+      "id": 28,
+      "estacion": 4,
+      "atractivo": "Cascada de Chorrolato – Quebrada El Hato",
+      "ilustracion": "/assets/ilustraciones/20-cascada-de-chorrolato.webp",
+      "tipo": "ordenar",
+      "pregunta": "Ordena este relato del agua, desde su nacimiento hasta identificar una de sus caídas.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Se reconoce Chorrolato como uno de los saltos"
+        },
+        {
+          "id": "B",
+          "texto": "La quebrada nace en la serranía de Las Baldías"
+        },
+        {
+          "id": "C",
+          "texto": "La quebrada desciende por un sistema de cascadas"
+        }
+      ],
+      "clave": ["B", "C", "A"],
+      "explicacion": "Chorrolato forma parte del sistema de cascadas de la quebrada El Hato, en el entorno rural de Potrerito."
+    },
+    {
+      "id": 29,
+      "estacion": 4,
+      "atractivo": "Cerro Quitasol, Área de Recreación Piamonte y paisaje campesino de San Félix",
+      "ilustracion": "/assets/ilustraciones/19-cerro-quitasol.webp",
+      "tipo": "emparejar",
+      "pregunta": "Une cada lugar con su pista.",
+      "elementos": [
+        {
+          "id": "e1",
+          "texto": "Cerro Quitasol"
+        },
+        {
+          "id": "e2",
+          "texto": "Piamonte"
+        },
+        {
+          "id": "e3",
+          "texto": "Paisaje campesino de San Félix"
+        }
+      ],
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Fincas lecheras, potreros y caminos veredales"
+        },
+        {
+          "id": "B",
+          "texto": "Área protegida urbana que alberga la Casa Piamonte"
+        },
+        {
+          "id": "C",
+          "texto": "Cerro que integra el distrito de manejo Quitasol–La Holanda"
+        }
+      ],
+      "clave": {
+        "e1": "C",
+        "e2": "B",
+        "e3": "A"
+      },
+      "explicacion": "En Bello, la conservación del paisaje se puede conocer desde un parque urbano, un cerro y un territorio de tradición campesina."
+    },
+    {
+      "id": 30,
+      "estacion": 4,
+      "atractivo": "Festival Internacional del Tango y Festival del Baile Bravo y la Rumba",
+      "ilustracion": "/assets/ilustraciones/15-festival-internacional-del-tango.webp",
+      "tipo": "emparejar",
+      "pregunta": "Conecta cada festival con el repertorio que celebra.",
+      "elementos": [
+        {
+          "id": "e1",
+          "texto": "Festival Internacional del Tango"
+        },
+        {
+          "id": "e2",
+          "texto": "Festival del Baile Bravo y la Rumba"
+        }
+      ],
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Baile bravo, rumba y danzas tradicionales como la redova"
+        },
+        {
+          "id": "B",
+          "texto": "Tango en su música, canto y baile"
+        }
+      ],
+      "clave": {
+        "e1": "B",
+        "e2": "A"
+      },
+      "explicacion": "Las dos celebraciones muestran distintas formas de vivir y transmitir la música y la danza en Bello."
+    },
+    {
+      "id": 31,
+      "estacion": 4,
+      "atractivo": "Festibello y Fiestas del Cerro Quitasol",
+      "ilustracion": "/assets/ilustraciones/16-festibello.webp",
+      "tipo": "ordenar",
+      "pregunta": "Ordena tres hitos de Festibello, desde sus antecedentes hasta su institucionalización.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "El certamen adopta el nombre Festibello"
+        },
+        {
+          "id": "B",
+          "texto": "El Concejo Municipal lo institucionaliza"
+        },
+        {
+          "id": "C",
+          "texto": "Surge una iniciativa musical en Fontidueño"
+        }
+      ],
+      "clave": ["C", "A", "B"],
+      "explicacion": "La iniciativa surgió en 1972, el nombre llegó en 1998 y la institucionalización en 2010. Festibello ha formado parte de la programación de las Fiestas del Cerro Quitasol."
+    },
+    {
+      "id": 32,
+      "estacion": 4,
+      "atractivo": "Casa de la Cultura Cerro del Ángel y Fiestas del Cerro Quitasol",
+      "ilustracion": "/assets/ilustraciones/10-cerro-del-angel.webp",
+      "tipo": "emparejar",
+      "pregunta": "Conecta cada referente con su pista.",
+      "elementos": [
+        {
+          "id": "e1",
+          "texto": "Casa de la Cultura Cerro del Ángel"
+        },
+        {
+          "id": "e2",
+          "texto": "Fiestas del Cerro Quitasol"
+        }
+      ],
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "Celebración municipal en distintos escenarios urbanos y rurales"
+        },
+        {
+          "id": "B",
+          "texto": "Espacio de formación artística que conserva la Portada del Silencio del Calvario"
+        }
+      ],
+      "clave": {
+        "e1": "B",
+        "e2": "A"
+      },
+      "explicacion": "La Casa reúne formación y memoria del antiguo Monte Calvario. Las fiestas llevan actividades culturales, recreativas y deportivas a distintos sectores."
+    }
+  ],
+  "niveles": [
+    {
+      "min": 0,
+      "max": 9,
+      "insignia": "Curioso de Bello",
+      "mensaje": "Ya diste el primer paso. Sigue investigando para convertirte en un verdadero Viajero Bellanita."
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "insignia": "Explorador de Bello",
+      "mensaje": "Ya reconoces varias historias. Puedes mejorar si revisas las paradas que más te sorprendieron."
+    },
+    {
+      "min": 20,
+      "max": 25,
+      "insignia": "Buen viajero",
+      "mensaje": "Conoces buena parte del recorrido. Vuelve sobre los retos que te faltaron y da el último paso."
+    },
+    {
+      "min": 26,
+      "max": 32,
+      "insignia": "Viajero Bellanita",
+      "mensaje": "Viajaste por el tiempo y descubriste los principales atractivos naturales y culturales de Bello. De los caminos de Hatoviejo a los talleres, los telares y los paisajes de hoy, cada parada te dejó una historia. Ahora el mejor viaje empieza al salir a encontrarlas."
+    }
+  ]
+}
