@@ -23,7 +23,10 @@ export function estadoInicial(total = DATOS.retos.length): EstadoJuego {
   };
 }
 
-/** Las piezas se ganan al completar los retos 2, 4, 6 y 8 de cada estación. */
+/**
+ * Las piezas se ganan al completar los retos 2, 4, 6 y 8 de cada estación,
+ * se acierte o no (decisión confirmada: premian el recorrido, no el puntaje).
+ */
 export function piezaDelReto(indice: number): number | null {
   const posicion = indice % RETOS_POR_ESTACION; // 0–7
   if (posicion % 2 === 0) return null;

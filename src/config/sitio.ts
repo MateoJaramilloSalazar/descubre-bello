@@ -1,8 +1,9 @@
 /**
- * Datos editables del sitio. PENDIENTES DE CONFIRMAR CON EL CLIENTE (PLAN §15).
+ * Datos editables del sitio (PLAN §15). El dominio está confirmado; la
+ * política de tratamiento de datos sigue pendiente con el cliente.
  */
 export const SITIO = {
-  /** URL final del subdominio (va en los QR impresos). */
+  /** URL final del subdominio, confirmada (va en los QR impresos). */
   url: "https://gamificacion.bellotravel.co",
 
   /** Texto del pie: dependencia responsable. */
