@@ -1,3 +1,4 @@
+import { TiposDeViajero } from "@/components/juego/TiposDeViajero";
 import { LogoCiudad } from "@/components/marca/logos";
 import { IntroPortal } from "./IntroPortal";
 import { Universo } from "./Universo";
@@ -53,6 +54,9 @@ export function Hero() {
         >
           Explora el mapa y descubre lugares para vivir y disfrutar de Bello a tu propio ritmo.
         </p>
+        <div data-hero="texto" className="mt-8 w-full max-w-2xl sm:mt-10">
+          <TiposDeViajero />
+        </div>
       </div>
 
       <CintasMarca />

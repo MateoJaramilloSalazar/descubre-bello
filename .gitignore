@@ -48,3 +48,6 @@ next-env.d.ts
 
 # ajustes locales de Claude Code
 .claude/settings.local.json
+
+# ZIP para el cliente
+entrega/

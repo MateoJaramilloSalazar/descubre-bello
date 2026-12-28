@@ -86,7 +86,7 @@ const lista: Array<[number, string, string, string]> = [
     13,
     "Queso campesino\nde hoja",
     "13-queso-campesino-de-hoja",
-    "Quesito envuelto en hoja de achira, saber lechero de San Félix.",
+    "Quesito envuelto en hoja de bijao, saber lechero de San Félix.",
   ],
   [
     14,

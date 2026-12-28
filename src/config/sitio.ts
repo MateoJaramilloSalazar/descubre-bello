@@ -18,5 +18,5 @@ export const SITIO = {
   /** PDF del mapa turístico y nombre con el que se descarga. */
   mapaPdf: "/assets/mapa-turistico-bello.pdf",
   mapaNombreDescarga: "Mapa turistico de Bello.pdf",
-  mapaPeso: "4,7 MB",
+  mapaPeso: "4,0 MB",
 } as const;

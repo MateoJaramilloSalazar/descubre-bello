@@ -215,15 +215,15 @@
       "opciones": [
         {
           "id": "A",
-          "texto": "Achira"
+          "texto": "Bijao"
         },
         {
           "id": "B",
-          "texto": "Café"
+          "texto": "Rascadera"
         },
         {
           "id": "C",
-          "texto": "Guayabo"
+          "texto": "Platanillo"
         }
       ],
       "clave": "A",

@@ -3,24 +3,20 @@
 /* eslint-disable @next/next/no-img-element -- sitio estático: <img> normal (PLAN §9) */
 import { useRef } from "react";
 import { claseBoton, IconoFlecha } from "@/components/ui/Boton";
-import { CURVA, gsap, sinMovimiento, useGSAP } from "@/lib/animacion";
+import { CURVA, gsap, useGSAP } from "@/lib/animacion";
 import { DATOS, RETOS_POR_ESTACION } from "@/lib/juego/datos";
 import type { EstadoJuego } from "@/lib/juego/tipos";
-import { AvanceAutomatico } from "./AvanceAutomatico";
 import { Humo } from "./Humo";
+import { TiposDeViajero } from "./TiposDeViajero";
 
 /**
- * Entrada (PLAN §6.2 paso 1): texto del guion y una carga de unos segundos
- * tras la que el viaje empieza solo. Si hay un boleto guardado, ofrece
- * continuarlo o empezar de nuevo.
+ * Entrada (PLAN §6.2 paso 1): texto del guion, tipos de viajero y «Cómo se
+ * juega», todo a la vista. El viaje empieza con el botón (sin tiempo límite de
+ * lectura). Si hay un boleto guardado, ofrece continuarlo o empezar de nuevo.
  * Animación (GSAP): la locomotora entra por la izquierda,
  * traqueteando hasta frenar. Detrás, el paisaje de Bello pasa en tres planos
  * (lejos lento, cerca rápido) y frena con el tren, como en un paneo de cámara.
  */
-
-/** Duración de la carga antes de partir y momento del relevo de textos (s). */
-const SEGUNDOS_CARGA = 12;
-const RELEVO = 5;
 
 /** Planos del paisaje: cuánto se desplazan durante la llegada (px). */
 const PLANOS: { recorrido: number; piezas: { src: string; clase: string }[] }[] = [
@@ -63,30 +59,7 @@ export function Entrada({
   alEmpezarDeNuevo: () => void;
 }) {
   const escena = useRef<HTMLDivElement>(null);
-  const textos = useRef<HTMLDivElement>(null);
-  const nuevo = !guardada;
 
-  // Relevo de textos durante la carga: la entradilla se va y llega «Cómo se juega».
-  useGSAP(
-    () => {
-      if (!nuevo) return;
-      const quieto = sinMovimiento();
-      gsap
-        .timeline({ delay: RELEVO })
-        .to("[data-entradilla]", {
-          autoAlpha: 0,
-          y: quieto ? 0 : -16,
-          duration: quieto ? 0.01 : 0.45,
-          ease: CURVA.sale,
-        })
-        .fromTo(
-          "[data-como-se-juega]",
-          { autoAlpha: 0, y: quieto ? 0 : 24, scale: quieto ? 1 : 0.97 },
-          { autoAlpha: 1, y: 0, scale: 1, duration: quieto ? 0.01 : 0.8, ease: CURVA.entra },
-        );
-    },
-    { scope: textos, dependencies: [nuevo], revertOnUpdate: true },
-  );
   const estacion = guardada ? Math.floor(guardada.indiceActual / RETOS_POR_ESTACION) + 1 : 1;
 
   useGSAP(
@@ -183,29 +156,22 @@ export function Entrada({
         </div>
       </div>
 
-      {/* Viaje nuevo: primero la entradilla y, a los segundos, «Cómo se juega»
-          en el mismo lugar (las dos comparten celda: la página no se alarga). */}
-      <div ref={textos} className="mt-8 grid w-full max-w-[52ch] place-items-center">
-        <p data-entradilla className="[grid-area:1/1] text-lg leading-relaxed sm:text-xl">
-          {DATOS.entrada}
-        </p>
-        {!guardada && (
-          <section
-            data-como-se-juega
-            aria-labelledby="como-se-juega"
-            className="invisible w-full rounded-3xl bg-blanco/70 px-6 py-5 text-left opacity-0 shadow-[0_14px_30px_-22px_rgb(19_40_90/0.5)] [grid-area:1/1] sm:px-8"
-          >
-            <h2 id="como-se-juega" className="etiqueta text-sm text-azul">
-              Cómo se juega
-            </h2>
-            <p className="mt-2 text-[1.0625rem] leading-relaxed sm:text-lg">
-              Recorrerás cuatro estaciones y en cada una visitarás lugares de Bello y descubrirás su
-              historia, sus tradiciones y su gente. Responde los retos para sumar puntos y demuestra
-              que eres un auténtico bellanita.
-            </p>
-          </section>
-        )}
-      </div>
+      <p className="mt-8 max-w-[52ch] text-lg leading-relaxed sm:text-xl">{DATOS.entrada}</p>
+
+      <TiposDeViajero className="mt-8 bg-blanco/70" />
+
+      {!guardada && (
+        <section aria-labelledby="como-se-juega" className="mt-8 max-w-[52ch]">
+          <h2 id="como-se-juega" className="etiqueta text-sm text-azul">
+            Cómo se juega
+          </h2>
+          <p className="mt-2 text-[1.0625rem] leading-relaxed sm:text-lg">
+            Recorrerás cuatro estaciones y en cada una visitarás lugares de Bello y descubrirás su
+            historia, sus tradiciones y su gente. Responde los retos para sumar puntos y demuestra
+            que eres un auténtico bellanita.
+          </p>
+        </section>
+      )}
 
       <div className="mt-8 flex w-full flex-col items-center gap-3">
         {guardada ? (
@@ -225,14 +191,14 @@ export function Entrada({
             </button>
           </>
         ) : (
-          // Quien llega desde la landing ya pulsó «Subir al tren»: aquí el
-          // tren carga y parte solo, sin repetir el botón.
-          <AvanceAutomatico
-            mensaje="Preparando tu viaje"
-            detalle="El tren sale en unos segundos"
-            segundos={SEGUNDOS_CARGA}
-            alTerminar={alSubir}
-          />
+          <button
+            type="button"
+            onClick={alSubir}
+            className={claseBoton("principal", "w-full sm:w-auto")}
+          >
+            Comenzar el viaje
+            <IconoFlecha />
+          </button>
         )}
       </div>
     </div>

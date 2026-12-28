@@ -34,8 +34,8 @@ async function jugar(nombre, viewport, escala, capturarTodo) {
     await p.evaluate(() => localStorage.clear());
     await p.reload();
     await foto("01-entrada");
-    // Sin botón: el tren carga (~8 s) y el viaje empieza solo.
-    await p.getByRole("status").filter({ hasText: "Preparando tu viaje" }).waitFor();
+    // El viaje empieza con el botón: no hay tiempo límite de lectura.
+    await p.getByRole("button", { name: "Comenzar el viaje" }).click();
 
     let aciertos = 0;
     for (let i = 0; i < 32; i++) {

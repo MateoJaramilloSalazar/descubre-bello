@@ -31,7 +31,7 @@ export function PieDePagina() {
               Política de tratamiento de datos
             </a>
           ) : (
-            <p className="mt-2">Política de tratamiento de datos (enlace por confirmar)</p>
+            <p className="mt-2">Política de tratamiento de datos</p>
           )}
           <p className="mt-2 text-sm text-navy/75">
             Este sitio no recoge datos personales ni usa cookies.
