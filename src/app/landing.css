@@ -78,3 +78,23 @@
     transition: none;
   }
 }
+
+/* Flecha «seguir bajando» de la portada: dos saltitos y una pausa. */
+@keyframes flecha-salta {
+  0%,
+  55%,
+  100% {
+    translate: 0 0;
+  }
+  15%,
+  39% {
+    translate: 0 9px;
+  }
+  27% {
+    translate: 0 0;
+  }
+}
+
+.flecha-bajar {
+  animation: flecha-salta 1.8s ease-in-out infinite;
+}

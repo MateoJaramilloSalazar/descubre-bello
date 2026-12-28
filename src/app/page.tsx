@@ -21,8 +21,10 @@ export default function Inicio() {
       <main id="contenido">
         {/* Bienvenida (texto propuesto, editable) */}
         <section
+          id="bienvenida"
+          tabIndex={-1}
           aria-labelledby="titulo-bienvenida"
-          className="mx-auto max-w-6xl px-5 pt-10 sm:px-8 sm:pt-14"
+          className="mx-auto max-w-6xl px-5 pt-10 sm:px-8 sm:pt-14 focus:outline-none"
         >
           <div data-revelar className="mx-auto max-w-[60ch] text-center">
             <h2 id="titulo-bienvenida" className="titulo-display text-[2.25rem] sm:text-[2.75rem]">

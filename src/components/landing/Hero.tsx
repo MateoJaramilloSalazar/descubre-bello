@@ -1,5 +1,6 @@
 import { TiposDeViajero } from "@/components/juego/TiposDeViajero";
 import { LogoCiudad } from "@/components/marca/logos";
+import { FlechaBajar } from "./FlechaBajar";
 import { IntroPortal } from "./IntroPortal";
 import { Universo } from "./Universo";
 
@@ -12,7 +13,7 @@ import { Universo } from "./Universo";
  */
 export function Hero() {
   return (
-    <header className="relative overflow-hidden">
+    <header className="relative overflow-clip">
       {/* Fondo blanco del hero. Termina a media altura de las cintas: de ahí
           para abajo el blanco lo pone la onda del divisor (data-relleno) y
           bajo la última cinta se ve el papel crema de la página. */}
@@ -57,6 +58,7 @@ export function Hero() {
         <div data-hero="texto" className="mt-8 w-full max-w-2xl sm:mt-10">
           <TiposDeViajero />
         </div>
+        <FlechaBajar destino="bienvenida" />
       </div>
 
       <CintasMarca />
